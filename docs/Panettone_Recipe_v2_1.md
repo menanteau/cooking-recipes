@@ -74,6 +74,8 @@ Let it proof in the molds until the top of the dough is 1.5-2cm below the rim (n
 **Step 9: Bake**
 
 Bake at 340F (170C) for 45 minutes total: 25 minutes uncovered, then 20 minutes covered loosely with aluminum foil. Hang upside down until cold.
+old-version — Bake for 20 minutes uncovered at 335F + 10 minutes covered with aluminum foil. Hang upside down until cold.
+
 
 **Changes from v2.0**
 
